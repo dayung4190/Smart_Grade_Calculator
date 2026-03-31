@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Grade Calculator</h1>
+        <div class="input-section">
+            <input type="number" id="scoreInput" placeholder="Enter Score">
+            <button onclick="addScore()">Add Score</button>
+        </div>
+        <div class="scores">
+            <h3>Scores</h3>
+            <ul id="scoreList"></ul>
+        </div>
+        <div class="exam-section">
+            <h3>Final Exam Score</h3>
+            <input type="number" id="examScore" placeholder="Enter exam score">
+        </div>
+        <button class="calculate" onclick="calculate()">Calculate Result</button>
+        <div class="results" id="results"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
